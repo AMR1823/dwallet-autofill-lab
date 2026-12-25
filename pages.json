@@ -3,234 +3,272 @@
   "id": "login_en_email_label",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 13
  },
  {
   "id": "login_en_email_aria",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 13
  },
  {
   "id": "login_en_email_ph",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 13
  },
  {
   "id": "pair_en_email_label",
   "expect": {
    "u1": "USERNAME",
    "p1": "PASSWORD"
-  }
+  },
+  "first_len": 13
  },
  {
   "id": "login_ar_email_label",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 17
  },
  {
   "id": "login_ar_email_aria",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 17
  },
  {
   "id": "login_ar_email_ph",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 17
  },
  {
   "id": "pair_ar_email_label",
   "expect": {
    "u1": "USERNAME",
    "p1": "PASSWORD"
-  }
+  },
+  "first_len": 17
  },
  {
   "id": "login_it_user_label",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "login_it_user_aria",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "login_it_user_ph",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "pair_it_user_label",
   "expect": {
    "u1": "USERNAME",
    "p1": "PASSWORD"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "login_ar_email_tatweel_label",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 19
  },
  {
   "id": "login_ar_email_tatweel_aria",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 19
  },
  {
   "id": "login_ar_email_tatweel_ph",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 19
  },
  {
   "id": "pair_ar_email_tatweel_label",
   "expect": {
    "u1": "USERNAME",
    "p1": "PASSWORD"
-  }
+  },
+  "first_len": 19
  },
  {
   "id": "login_ar_mobile_marked_label",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 52
  },
  {
   "id": "login_ar_mobile_marked_aria",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 52
  },
  {
   "id": "login_ar_mobile_marked_ph",
   "expect": {
    "u1": "USERNAME"
-  }
+  },
+  "first_len": 52
  },
  {
   "id": "pair_ar_mobile_marked_label",
   "expect": {
    "u1": "USERNAME",
    "p1": "PASSWORD"
-  }
+  },
+  "first_len": 52
  },
  {
   "id": "neg_en_search_label",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 6
  },
  {
   "id": "neg_en_search_aria",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 6
  },
  {
   "id": "neg_en_search_ph",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 6
  },
  {
   "id": "neg_en_tax_label",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 6
  },
  {
   "id": "neg_en_tax_aria",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 6
  },
  {
   "id": "neg_en_tax_ph",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 6
  },
  {
   "id": "neg_en_promo_label",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 10
  },
  {
   "id": "neg_en_promo_aria",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 10
  },
  {
   "id": "neg_en_promo_ph",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 10
  },
  {
   "id": "neg_ar_search_label",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 3
  },
  {
   "id": "neg_ar_search_aria",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 3
  },
  {
   "id": "neg_ar_search_ph",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 3
  },
  {
   "id": "neg_ar_tax_label",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 13
  },
  {
   "id": "neg_ar_tax_aria",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 13
  },
  {
   "id": "neg_ar_tax_ph",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 13
  },
  {
   "id": "neg_it_fiscal_label",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 14
  },
  {
   "id": "neg_it_fiscal_aria",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 14
  },
  {
   "id": "neg_it_fiscal_ph",
   "expect": {
    "x1": "none"
-  }
+  },
+  "first_len": 14
  },
  {
   "id": "card_en_label",
@@ -239,7 +277,8 @@
    "c2": "CARD_HOLDER",
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "card_en_ph",
@@ -248,7 +287,8 @@
    "c2": "CARD_HOLDER",
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "card_ar_label",
@@ -257,7 +297,8 @@
    "c2": "CARD_HOLDER",
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "card_ar_ph",
@@ -266,7 +307,8 @@
    "c2": "CARD_HOLDER",
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "card_it_label",
@@ -275,7 +317,8 @@
    "c2": "CARD_HOLDER",
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 18
  },
  {
   "id": "card_it_ph",
@@ -284,7 +327,8 @@
    "c2": "CARD_HOLDER",
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 18
  },
  {
   "id": "card_passenger_label",
@@ -293,7 +337,8 @@
    "c1": "CARD_NUMBER",
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 14
  },
  {
   "id": "exp_mmyy_slash",
@@ -301,7 +346,8 @@
    "c1": "CARD_NUMBER",
    "c3": "CARD_EXPIRY MM/YY",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "exp_mmyyyy_slash",
@@ -309,7 +355,8 @@
    "c1": "CARD_NUMBER",
    "c3": "CARD_EXPIRY MM/YYYY",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "exp_mmyy_compact",
@@ -317,7 +364,8 @@
    "c1": "CARD_NUMBER",
    "c3": "CARD_EXPIRY MMYY",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "exp_aayy_tr",
@@ -325,7 +373,8 @@
    "c1": "CARD_NUMBER",
    "c3": "CARD_EXPIRY AA/YY",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "exp_mmaa_it",
@@ -333,7 +382,8 @@
    "c1": "CARD_NUMBER",
    "c3": "CARD_EXPIRY MM/AA",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "exp_split_yy",
@@ -342,7 +392,8 @@
    "m1": "CARD_MONTH",
    "y2": "CARD_YEAR YY",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 11
  },
  {
   "id": "exp_split_yyyy",
@@ -351,6 +402,25 @@
    "m1": "CARD_MONTH",
    "y4": "CARD_YEAR YYYY",
    "c4": "CARD_CVV"
-  }
+  },
+  "first_len": 11
+ },
+ {
+  "id": "card_gift_label",
+  "expect": {
+   "g1": "none",
+   "c3": "CARD_EXPIRY",
+   "c4": "CARD_CVV"
+  },
+  "first_len": 9
+ },
+ {
+  "id": "exp_label_yyyy",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "c3": "CARD_EXPIRY MM/YYYY",
+   "c4": "CARD_CVV"
+  },
+  "first_len": 11
  }
 ]
