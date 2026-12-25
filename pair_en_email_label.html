@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dwallet autofill lab - pair_en_email_label</title>
+<style>body{font-family:sans-serif;margin:20px;font-size:18px}.note{background:#fff3cd;padding:8px;font-size:14px}
+label{display:block;margin:14px 0 4px}input,select{font-size:18px;width:92%;padding:10px}
+pre{background:#eef;padding:8px;font-size:15px;white-space:pre-wrap}</style></head>
+<body><div class="note">Synthetic test page for Dwallet autofill checks. Do not type real data. Nothing is sent or stored.</div>
+<h3 id="pid">pair_en_email_label</h3>
+<form action="#" onsubmit="return false" autocomplete="on">
+<label for="u1">Email address</label><input id="u1" name="v_u1" type="text">
+<label for="p1">Password</label><input id="p1" name="v_p1" type="password">
+<br><button type="button">Continue</button></form>
+<pre id="status">waiting</pre>
+<script>
+function shape(v){return v.replace(/[0-9]/g,'#').replace(/[^#\s\/\-.:]/g,'a');}
+function show(){var out=[];document.querySelectorAll('input,select').forEach(function(e){
+ var v=e.value||'';out.push(e.id+': '+(v.length?('filled '+v.length+' '+shape(v)):'empty'));});
+ document.getElementById('status').textContent=out.join('\n');}
+document.addEventListener('input',show,true);document.addEventListener('change',show,true);setInterval(show,700);show();
+</script></body></html>

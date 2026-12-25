@@ -1,0 +1,331 @@
+[
+ {
+  "id": "login_en_email_label",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "login_en_email_aria",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "login_en_email_ph",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "pair_en_email_label",
+  "expect": {
+   "u1": "USERNAME",
+   "p1": "PASSWORD"
+  }
+ },
+ {
+  "id": "login_ar_email_label",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "login_ar_email_aria",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "login_ar_email_ph",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "pair_ar_email_label",
+  "expect": {
+   "u1": "USERNAME",
+   "p1": "PASSWORD"
+  }
+ },
+ {
+  "id": "login_it_user_label",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "login_it_user_aria",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "login_it_user_ph",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "pair_it_user_label",
+  "expect": {
+   "u1": "USERNAME",
+   "p1": "PASSWORD"
+  }
+ },
+ {
+  "id": "login_ar_email_tatweel_label",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "login_ar_email_tatweel_aria",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "login_ar_email_tatweel_ph",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "pair_ar_email_tatweel_label",
+  "expect": {
+   "u1": "USERNAME",
+   "p1": "PASSWORD"
+  }
+ },
+ {
+  "id": "neg_en_search_label",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_en_search_aria",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_en_search_ph",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_en_tax_label",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_en_tax_aria",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_en_tax_ph",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_en_promo_label",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_en_promo_aria",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_en_promo_ph",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_ar_search_label",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_ar_search_aria",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_ar_search_ph",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_ar_tax_label",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_ar_tax_aria",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_ar_tax_ph",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_it_fiscal_label",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_it_fiscal_aria",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "neg_it_fiscal_ph",
+  "expect": {
+   "x1": "none"
+  }
+ },
+ {
+  "id": "card_en_label",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "c2": "CARD_HOLDER",
+   "c3": "CARD_EXPIRY",
+   "c4": "CARD_CVV"
+  }
+ },
+ {
+  "id": "card_en_ph",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "c2": "CARD_HOLDER",
+   "c3": "CARD_EXPIRY",
+   "c4": "CARD_CVV"
+  }
+ },
+ {
+  "id": "card_ar_label",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "c2": "CARD_HOLDER",
+   "c3": "CARD_EXPIRY",
+   "c4": "CARD_CVV"
+  }
+ },
+ {
+  "id": "card_ar_ph",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "c2": "CARD_HOLDER",
+   "c3": "CARD_EXPIRY",
+   "c4": "CARD_CVV"
+  }
+ },
+ {
+  "id": "card_it_label",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "c2": "CARD_HOLDER",
+   "c3": "CARD_EXPIRY",
+   "c4": "CARD_CVV"
+  }
+ },
+ {
+  "id": "card_it_ph",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "c2": "CARD_HOLDER",
+   "c3": "CARD_EXPIRY",
+   "c4": "CARD_CVV"
+  }
+ },
+ {
+  "id": "card_passenger_label",
+  "expect": {
+   "n1": "none",
+   "c1": "CARD_NUMBER",
+   "c3": "CARD_EXPIRY",
+   "c4": "CARD_CVV"
+  }
+ },
+ {
+  "id": "exp_mmyy_slash",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "c3": "CARD_EXPIRY MM/YY",
+   "c4": "CARD_CVV"
+  }
+ },
+ {
+  "id": "exp_mmyyyy_slash",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "c3": "CARD_EXPIRY MM/YYYY",
+   "c4": "CARD_CVV"
+  }
+ },
+ {
+  "id": "exp_mmyy_compact",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "c3": "CARD_EXPIRY MMYY",
+   "c4": "CARD_CVV"
+  }
+ },
+ {
+  "id": "exp_aayy_tr",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "c3": "CARD_EXPIRY AA/YY",
+   "c4": "CARD_CVV"
+  }
+ },
+ {
+  "id": "exp_mmaa_it",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "c3": "CARD_EXPIRY MM/AA",
+   "c4": "CARD_CVV"
+  }
+ },
+ {
+  "id": "exp_split_yy",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "m1": "CARD_MONTH",
+   "y2": "CARD_YEAR YY",
+   "c4": "CARD_CVV"
+  }
+ },
+ {
+  "id": "exp_split_yyyy",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "m1": "CARD_MONTH",
+   "y4": "CARD_YEAR YYYY",
+   "c4": "CARD_CVV"
+  }
+ }
+]
