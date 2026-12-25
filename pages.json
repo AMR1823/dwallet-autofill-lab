@@ -100,6 +100,31 @@
   }
  },
  {
+  "id": "login_ar_mobile_marked_label",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "login_ar_mobile_marked_aria",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "login_ar_mobile_marked_ph",
+  "expect": {
+   "u1": "USERNAME"
+  }
+ },
+ {
+  "id": "pair_ar_mobile_marked_label",
+  "expect": {
+   "u1": "USERNAME",
+   "p1": "PASSWORD"
+  }
+ },
+ {
   "id": "neg_en_search_label",
   "expect": {
    "x1": "none"
