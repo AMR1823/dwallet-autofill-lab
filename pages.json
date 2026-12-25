@@ -4,21 +4,36 @@
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 13
+  "first_len": 13,
+  "first_sig": {
+   "label_len": 13,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "login_en_email_aria",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 13
+  "first_len": 13,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 13,
+   "hint": false
+  }
  },
  {
   "id": "login_en_email_ph",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 13
+  "first_len": 13,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "pair_en_email_label",
@@ -26,28 +41,48 @@
    "u1": "USERNAME",
    "p1": "PASSWORD"
   },
-  "first_len": 13
+  "first_len": 13,
+  "first_sig": {
+   "label_len": 13,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "login_ar_email_label",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 17
+  "first_len": 17,
+  "first_sig": {
+   "label_len": 17,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "login_ar_email_aria",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 17
+  "first_len": 17,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 17,
+   "hint": false
+  }
  },
  {
   "id": "login_ar_email_ph",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 17
+  "first_len": 17,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "pair_ar_email_label",
@@ -55,28 +90,48 @@
    "u1": "USERNAME",
    "p1": "PASSWORD"
   },
-  "first_len": 17
+  "first_len": 17,
+  "first_sig": {
+   "label_len": 17,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "login_it_user_label",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "login_it_user_aria",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 11,
+   "hint": false
+  }
  },
  {
   "id": "login_it_user_ph",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "pair_it_user_label",
@@ -84,28 +139,48 @@
    "u1": "USERNAME",
    "p1": "PASSWORD"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "login_ar_email_tatweel_label",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 19
+  "first_len": 19,
+  "first_sig": {
+   "label_len": 19,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "login_ar_email_tatweel_aria",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 19
+  "first_len": 19,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 19,
+   "hint": false
+  }
  },
  {
   "id": "login_ar_email_tatweel_ph",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 19
+  "first_len": 19,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "pair_ar_email_tatweel_label",
@@ -113,28 +188,48 @@
    "u1": "USERNAME",
    "p1": "PASSWORD"
   },
-  "first_len": 19
+  "first_len": 19,
+  "first_sig": {
+   "label_len": 19,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "login_ar_mobile_marked_label",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 52
+  "first_len": 52,
+  "first_sig": {
+   "label_len": 52,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "login_ar_mobile_marked_aria",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 52
+  "first_len": 52,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 52,
+   "hint": false
+  }
  },
  {
   "id": "login_ar_mobile_marked_ph",
   "expect": {
    "u1": "USERNAME"
   },
-  "first_len": 52
+  "first_len": 52,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "pair_ar_mobile_marked_label",
@@ -142,133 +237,228 @@
    "u1": "USERNAME",
    "p1": "PASSWORD"
   },
-  "first_len": 52
+  "first_len": 52,
+  "first_sig": {
+   "label_len": 52,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "neg_en_search_label",
   "expect": {
    "x1": "none"
   },
-  "first_len": 6
+  "first_len": 6,
+  "first_sig": {
+   "label_len": 6,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "neg_en_search_aria",
   "expect": {
    "x1": "none"
   },
-  "first_len": 6
+  "first_len": 6,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 6,
+   "hint": false
+  }
  },
  {
   "id": "neg_en_search_ph",
   "expect": {
    "x1": "none"
   },
-  "first_len": 6
+  "first_len": 6,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "neg_en_tax_label",
   "expect": {
    "x1": "none"
   },
-  "first_len": 6
+  "first_len": 6,
+  "first_sig": {
+   "label_len": 6,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "neg_en_tax_aria",
   "expect": {
    "x1": "none"
   },
-  "first_len": 6
+  "first_len": 6,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 6,
+   "hint": false
+  }
  },
  {
   "id": "neg_en_tax_ph",
   "expect": {
    "x1": "none"
   },
-  "first_len": 6
+  "first_len": 6,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "neg_en_promo_label",
   "expect": {
    "x1": "none"
   },
-  "first_len": 10
+  "first_len": 10,
+  "first_sig": {
+   "label_len": 10,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "neg_en_promo_aria",
   "expect": {
    "x1": "none"
   },
-  "first_len": 10
+  "first_len": 10,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 10,
+   "hint": false
+  }
  },
  {
   "id": "neg_en_promo_ph",
   "expect": {
    "x1": "none"
   },
-  "first_len": 10
+  "first_len": 10,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "neg_ar_search_label",
   "expect": {
    "x1": "none"
   },
-  "first_len": 3
+  "first_len": 3,
+  "first_sig": {
+   "label_len": 3,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "neg_ar_search_aria",
   "expect": {
    "x1": "none"
   },
-  "first_len": 3
+  "first_len": 3,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 3,
+   "hint": false
+  }
  },
  {
   "id": "neg_ar_search_ph",
   "expect": {
    "x1": "none"
   },
-  "first_len": 3
+  "first_len": 3,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "neg_ar_tax_label",
   "expect": {
    "x1": "none"
   },
-  "first_len": 13
+  "first_len": 13,
+  "first_sig": {
+   "label_len": 13,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "neg_ar_tax_aria",
   "expect": {
    "x1": "none"
   },
-  "first_len": 13
+  "first_len": 13,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 13,
+   "hint": false
+  }
  },
  {
   "id": "neg_ar_tax_ph",
   "expect": {
    "x1": "none"
   },
-  "first_len": 13
+  "first_len": 13,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "neg_it_fiscal_label",
   "expect": {
    "x1": "none"
   },
-  "first_len": 14
+  "first_len": 14,
+  "first_sig": {
+   "label_len": 14,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "neg_it_fiscal_aria",
   "expect": {
    "x1": "none"
   },
-  "first_len": 14
+  "first_len": 14,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 14,
+   "hint": false
+  }
  },
  {
   "id": "neg_it_fiscal_ph",
   "expect": {
    "x1": "none"
   },
-  "first_len": 14
+  "first_len": 14,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "card_en_label",
@@ -278,7 +468,12 @@
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "card_en_ph",
@@ -288,7 +483,12 @@
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "card_ar_label",
@@ -298,7 +498,12 @@
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "card_ar_ph",
@@ -308,7 +513,12 @@
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "card_it_label",
@@ -318,7 +528,12 @@
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
   },
-  "first_len": 18
+  "first_len": 18,
+  "first_sig": {
+   "label_len": 18,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "card_it_ph",
@@ -328,7 +543,12 @@
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
   },
-  "first_len": 18
+  "first_len": 18,
+  "first_sig": {
+   "label_len": 0,
+   "aria_len": 0,
+   "hint": true
+  }
  },
  {
   "id": "card_passenger_label",
@@ -338,7 +558,12 @@
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
   },
-  "first_len": 14
+  "first_len": 14,
+  "first_sig": {
+   "label_len": 14,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "exp_mmyy_slash",
@@ -347,7 +572,12 @@
    "c3": "CARD_EXPIRY MM/YY",
    "c4": "CARD_CVV"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "exp_mmyyyy_slash",
@@ -356,7 +586,12 @@
    "c3": "CARD_EXPIRY MM/YYYY",
    "c4": "CARD_CVV"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "exp_mmyy_compact",
@@ -365,7 +600,12 @@
    "c3": "CARD_EXPIRY MMYY",
    "c4": "CARD_CVV"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "exp_aayy_tr",
@@ -374,7 +614,12 @@
    "c3": "CARD_EXPIRY AA/YY",
    "c4": "CARD_CVV"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "exp_mmaa_it",
@@ -383,7 +628,12 @@
    "c3": "CARD_EXPIRY MM/AA",
    "c4": "CARD_CVV"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "exp_split_yy",
@@ -393,7 +643,12 @@
    "y2": "CARD_YEAR YY",
    "c4": "CARD_CVV"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "exp_split_yyyy",
@@ -403,7 +658,12 @@
    "y4": "CARD_YEAR YYYY",
    "c4": "CARD_CVV"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "card_gift_label",
@@ -412,7 +672,12 @@
    "c3": "CARD_EXPIRY",
    "c4": "CARD_CVV"
   },
-  "first_len": 9
+  "first_len": 9,
+  "first_sig": {
+   "label_len": 9,
+   "aria_len": 0,
+   "hint": false
+  }
  },
  {
   "id": "exp_label_yyyy",
@@ -421,6 +686,69 @@
    "c3": "CARD_EXPIRY MM/YYYY",
    "c4": "CARD_CVV"
   },
-  "first_len": 11
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
+ },
+ {
+  "id": "card_ref_prose_label",
+  "expect": {
+   "r1": "none",
+   "c3": "CARD_EXPIRY",
+   "c4": "CARD_CVV"
+  },
+  "first_len": 74,
+  "first_sig": {
+   "label_len": 74,
+   "aria_len": 0,
+   "hint": false
+  }
+ },
+ {
+  "id": "exp_generic_ph_label_yyyy",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "c3": "CARD_EXPIRY MM/YYYY",
+   "c4": "CARD_CVV"
+  },
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
+ },
+ {
+  "id": "exp_split_label_yyyy",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "m1": "CARD_MONTH",
+   "y1": "CARD_YEAR YYYY",
+   "c4": "CARD_CVV"
+  },
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
+ },
+ {
+  "id": "exp_split_label_yy",
+  "expect": {
+   "c1": "CARD_NUMBER",
+   "m1": "CARD_MONTH",
+   "y1": "CARD_YEAR YY",
+   "c4": "CARD_CVV"
+  },
+  "first_len": 11,
+  "first_sig": {
+   "label_len": 11,
+   "aria_len": 0,
+   "hint": false
+  }
  }
 ]
